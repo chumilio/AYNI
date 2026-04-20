@@ -14,9 +14,9 @@ Este documento define el proceso de ingeniería de alto estándar para el proyec
 
 ### Fase 0: Descubrimiento y Requerimientos 🔍
 - [ ] Definir Persona del Usuario (Dueño de tienda, Empleado).
-- [ ] Documentar Requerimientos Funcionales (RF) y No Funcionales (RNF).
+- [ ] Documentar Requerimientos Funcionales (RF) y No Funcionales (RNF). Ver [REQUIREMENTS.md](file:///d:/ayni/REQUIREMENTS.md).
 - [ ] Crear Wireframes de UI/UX (Figma, stitch).
-- [ ] Diseñar el diagrama de Entidad-Relación de la base de datos.
+- [x] Diseñar el diagrama de Entidad-Relación de la base de datos. Ver [DATABASE_SCHEMA.md](file:///d:/ayni/DATABASE_SCHEMA.md).
 
 ### Fase 1: Cimientos Enterprise 🧱 (Fase Actual)
 - [ ] **Configuración de Arquitectura**: Implementación de capas (Data, Domain, Presentation).
