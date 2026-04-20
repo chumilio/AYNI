@@ -15,7 +15,7 @@ Este documento define el proceso de ingeniería de alto estándar para el proyec
 ### Fase 0: Descubrimiento y Requerimientos 🔍
 - [ ] Definir Persona del Usuario (Dueño de tienda, Empleado).
 - [ ] Documentar Requerimientos Funcionales (RF) y No Funcionales (RNF).
-- [ ] Crear Wireframes de UI/UX (Figma).
+- [ ] Crear Wireframes de UI/UX (Figma, stitch).
 - [ ] Diseñar el diagrama de Entidad-Relación de la base de datos.
 
 ### Fase 1: Cimientos Enterprise 🧱 (Fase Actual)
