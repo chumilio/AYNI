@@ -1,46 +1,46 @@
-# Clean Architecture Standards 🏗️
+# Estándares de Arquitectura Clean 🏗️
 
-Ayni follows **Clean Architecture** principles to ensure the mobile app is independent of libraries, easy to test, and highly scalable.
+Ayni sigue los principios de **Clean Architecture** para asegurar que la aplicación móvil sea independiente de librerías, fácil de probar y altamente escalable.
 
-## 📐 The Dependency Rule
-Dependencies only point **inwards**. The Domain layer knows nothing about the UI or the Database.
+## 📐 La Regla de Dependencia
+Las dependencias solo apuntan **hacia adentro**. La capa de Dominio no sabe nada de la UI o de la Base de Datos.
 
 ```mermaid
 graph RL
-    Presentation[Presentation Layer / UI] --> Domain[Domain Layer / Logic]
-    Data[Data Layer / Infrastructure] --> Domain
+    Presentation[Capa de Presentación / UI] --> Domain[Capa de Dominio / Lógica]
+    Data[Capa de Datos / Infraestructura] --> Domain
 ```
 
-## 📦 Layer Breakdown
+## 📦 Desglose de Capas
 
-### 1. Domain Layer (The Core)
-*Pure Kotlin - No Android Dependencies.*
-- **Entities**: Business models (e.g., `Product`, `Transaction`).
-- **Use Cases (Interactors)**: Single-purpose logic blocks (e.g., `FetchProductByBarcode`).
-- **Repository Interfaces**: Definitions of how data should be handled (implemented by the Data layer).
+### 1. Capa de Dominio (El Núcleo)
+*Kotlin Puro - Sin dependencias de Android.*
+- **Entidades**: Modelos de negocio (ej: `Product`, `Transaction`).
+- **Casos de Uso (Interactors)**: Bloques de lógica de propósito único (ej: `FetchProductByBarcode`).
+- **Interfaces de Repositorio**: Definiciones de cómo se deben manejar los datos (implementadas por la capa de Datos).
 
-### 2. Data Layer (The Implementation)
-*Handles Data Sources.*
-- **Repositories**: Implements Domain interfaces.
-- **Supabase Service**: Remote API interaction.
-- **Room Database**: Local cache for offline-first support.
-- **Mappers**: Converts Data Models (JSON/Entity) to Domain Models.
+### 2. Capa de Datos (La Implementación)
+*Maneja las fuentes de datos.*
+- **Repositorios**: Implementan las interfaces de Dominio.
+- **Servicio Supabase**: Interacción con la API remota.
+- **Base de Datos Room**: Cache local para soporte offline-first.
+- **Mappers**: Convierten modelos de datos (JSON/Entity) a modelos de Dominio.
 
-### 3. Presentation Layer (The UI)
-*User Interaction.*
-- **Jetpack Compose**: Declarative UI components.
-- **ViewModels**: Handles UI state and interacts with Use Cases.
-- **UI State**: Immutable states representing the screen's data.
+### 3. Capa de Presentación (La UI)
+*Interacción con el usuario.*
+- **Jetpack Compose**: Componentes de interfaz declarativos.
+- **ViewModels**: Manejan el estado de la UI e interactúan con los Casos de Uso.
+- **UI State**: Estados inmutables que representan los datos de la pantalla.
 
-## 💉 Dependency Injection (Hilt)
-We use **Hilt** to manage dependencies.
-- **SingletonComponent**: For Supabase clients and Databases.
-- **ViewModelComponent**: For Repository and Use Case injection into ViewModels.
+## 💉 Inyección de Dependencias (Hilt)
+Usamos **Hilt** para gestionar las dependencias.
+- **SingletonComponent**: Para clientes de Supabase y Bases de Datos.
+- **ViewModelComponent**: Para la inyección de Repositorios y Casos de Uso en los ViewModels.
 
-## 🧪 Testing Strategy
-- **Unit Tests**: Mandatory for **Domain Layer** (Use Cases). Goal: **70% Coverage**.
-- **Integration Tests**: Verification of Repository behavior with Mocked Supabase APIs.
-- **UI Tests**: Critical flow verification using Compose Testing library.
+## 🧪 Estrategia de Pruebas
+- **Pruebas Unitarias**: Obligatorias para la **Capa de Dominio** (Casos de Uso). Objetivo: **70% de Cobertura**.
+- **Pruebas de Integración**: Verificación del comportamiento de Repositorios con APIs de Supabase mockeadas.
+- **Pruebas de UI**: Verificación de flujos críticos usando la librería de pruebas de Compose.
 
 ---
-*Clean Code is a habit, not a goal.*
+*El código limpio es un hábito, no una meta.*

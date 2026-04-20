@@ -1,29 +1,29 @@
-# Contribution Guidelines 🤝
+# Guía de Contribución 🤝
 
-Welcome to the Ayni developer team! This document ensures we maintain a clean and professional codebase.
+¡Bienvenidos al equipo de desarrollo de Ayni! Este documento asegura que mantengamos una base de código limpia y profesional.
 
-## 🌿 Branching Strategy: GitHub Flow
-1. **Main Branch**: Only production-ready code. Protected branch.
-2. **Feature Branch**: Create a new branch for every task.
-   - Format: `feature/short-description` or `fix/short-description`.
-3. **Pull Request (PR)**: Always open a PR to merge into `main`.
+## 🌿 Estrategia de Ramas: GitHub Flow
+1. **Rama Main**: Solo código listo para producción. Rama protegida.
+2. **Rama de Funcionalidad (Feature)**: Crea una nueva rama por cada tarea.
+   - Formato: `feature/descripcion-corta` o `fix/descripcion-corta`.
+3. **Pull Request (PR)**: Siempre abre un PR para fusionar cambios en `main`.
 
-## 📜 Commit Message Standards
-We follow **Conventional Commits** to keep our history readable:
+## 📜 Estándares de Mensajes de Commit
+Seguimos los **Conventional Commits** para mantener un historial legible:
 
-- `feat:` -> A new feature for the user.
-- `fix:` -> A bug fix.
-- `docs:` -> Documentation changes only.
-- `chore:` -> Maintenance tasks (updates, configuration).
-- `refactor:` -> Code changes that neither fix a bug nor add a feature.
+- `feat:` -> Una nueva funcionalidad para el usuario.
+- `fix:` -> Corrección de un error.
+- `docs:` -> Solo cambios en la documentación.
+- `chore:` -> Tareas de mantenimiento (actualizaciones, configuración).
+- `refactor:` -> Cambios en el código que ni corrigen un error ni añaden una funcionalidad.
 
-**Example**: `feat: add barcode scanner integration`
+**Ejemplo**: `feat: integrar escáner de códigos de barras`
 
-## 🏁 PR Process
-1. Push your branch.
-2. Open a PR with a description of what changed.
-3. At least one team member must review the code.
-4. Once approved, merge using "Squash and Merge" for a clean history.
+## 🏁 Proceso de Pull Request (PR)
+1. Sube tu rama al repositorio.
+2. Abre un PR con una descripción de lo que cambió.
+3. Al menos un miembro del equipo debe revisar el código.
+4. Una vez aprobado, fusiona usando "Squash and Merge" para un historial limpio.
 
 ---
-*Practicing English: Using direct, clear, and professional language enhances global collaboration.*
+*Estándar Industrial: La consistencia en el historial de Git facilita el debugging y la colaboración.*

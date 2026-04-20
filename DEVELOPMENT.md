@@ -1,54 +1,54 @@
-# Professional Development Guide & Roadmap 🚀
+# Guía de Desarrollo y Hoja de Ruta 🚀
 
-This document defines the high-standard engineering process for the Ayni Android project.
+Este documento define el proceso de ingeniería de alto estándar para el proyecto Android Ayni.
 
-## 🛠 Tech Stack & Standards
-- **Language**: Kotlin 1.9+
-- **Architecture**: Clean Architecture (Layered)
+## 🛠 Stack Tecnológico y Estándares
+- **Lenguaje**: Kotlin 1.9+
+- **Arquitectura**: Clean Architecture (Por capas)
 - **UI**: Jetpack Compose
-- **DI**: Hilt (Industry Standard)
-- **Database**: Supabase + Room (Offline-first)
-- **Testing**: JUnit5 + MockK (Target: 70% Coverage in Domain Layer)
+- **DI**: Hilt (Estándar de la industria)
+- **Base de Datos**: Supabase + Room (Enfoque offline-first)
+- **Pruebas**: JUnit5 + MockK (Objetivo: 70% de cobertura en la capa de Dominio)
 
-## 📅 Standard SDLC Phases
+## 📅 Fases del Ciclo de Vida del Software (SDLC)
 
-### Phase 0: Discovery & Requirements 🔍
-- [ ] Define User Personas (Store Owner, Employee).
-- [ ] Document Functional Requirements (FR) and Non-Functional Requirements (NFR).
-- [ ] Create UI/UX Wireframes (Figma).
-- [ ] Design Database ERD (Entity Relationship Diagram).
+### Fase 0: Descubrimiento y Requerimientos 🔍
+- [ ] Definir Persona del Usuario (Dueño de tienda, Empleado).
+- [ ] Documentar Requerimientos Funcionales (RF) y No Funcionales (RNF).
+- [ ] Crear Wireframes de UI/UX (Figma).
+- [ ] Diseñar el diagrama de Entidad-Relación de la base de datos.
 
-### Phase 1: Enterprise Foundation 🧱 (Current)
-- [ ] **Architecture Setup**: Implementation of Clean Architecture layers (Data, Domain, UI).
-- [ ] **DI Framework**: Setup Hilt modules for Singleton/Activity scopes.
-- [ ] **Linting**: Configure `ktlint` and `detekt` to enforce code quality.
-- [ ] **Supabase Integration**: Setup Auth and Repository patterns for remote data.
+### Fase 1: Cimientos Enterprise 🧱 (Fase Actual)
+- [ ] **Configuración de Arquitectura**: Implementación de capas (Data, Domain, Presentation).
+- [ ] **DI Framework**: Configuración de módulos Hilt.
+- [ ] **Linting**: Configurar `ktlint` y `detekt` para forzar la calidad del código.
+- [ ] **Integración Supabase**: Configurar Auth y patrones Repository para datos remotos.
 
-### Phase 2: Core Scanning & Inventory 🔎
-- [ ] ML Kit implementation for barcode scanning.
-- [ ] Use Case: `GetProductByBarcode`.
-- [ ] Use Case: `AddProductToInventory`.
-- [ ] Room DB integration for local caching.
+### Fase 2: Escaneo e Inventario 🔎
+- [ ] Implementación de ML Kit para escaneo de códigos de barras.
+- [ ] Caso de uso: `GetProductByBarcode`.
+- [ ] Caso de uso: `AddProductToInventory`.
+- [ ] Integración de Room para cacheo local.
 
-### Phase 3: Sales & Billing 🧾
-- [ ] Use Case: `CalculateTransactionTotal`.
-- [ ] PDF Generation logic for receipts.
-- [ ] Cloud-Local synchronization logic.
+### Fase 3: Ventas y Facturación 🧾
+- [ ] Caso de uso: `CalculateTransactionTotal`.
+- [ ] Lógica de generación de PDFs para recibos.
+- [ ] Lógica de sincronización Nube-Local.
 
-## 🏁 Quality Gates (Industry Standard)
+## 🏁 Puertas de Calidad (Quality Gates)
 
-### Definition of Ready (DoR)
-A task is ready to be worked on only if:
-- [ ] It has a clear objective and acceptance criteria.
-- [ ] UI designs are finalized (if applicable).
-- [ ] Technical dependencies are cleared.
+### Definición de "Listo" (DoR - Definition of Ready)
+Una tarea está lista para desarrollarse solo si:
+- [ ] Tiene un objetivo claro y criterios de aceptación definidos.
+- [ ] Los diseños de UI están finalizados (si aplica).
+- [ ] Las dependencias técnicas están despejadas.
 
-### Definition of Done (DoD)
-A task is completed only if:
-- [ ] Code follows Clean Architecture principles.
-- [ ] **70%+ Unit Test coverage** for the corresponding business logic.
-- [ ] Code passes linting checks (`ktlint`).
-- [ ] PR is reviewed and approved by at least one peer.
+### Definición de "Hecho" (DoD - Definition of Done)
+Una tarea se considera completa solo si:
+- [ ] El código sigue los principios de Clean Architecture.
+- [ ] **70%+ de cobertura de pruebas unitarias** en la lógica de negocio.
+- [ ] El código pasa los chequeos de linting (`ktlint`).
+- [ ] El Pull Request (PR) es revisado y aprobado por al menos un compañero.
 
 ---
-*Follow the industry standard: "Measure twice, cut once."*
+*Estándar de la industria: "Mide dos veces, corta una."*

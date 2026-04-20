@@ -1,46 +1,46 @@
-# Product Requirements Document (PRD) - Ayni 📑
+# Documento de Requerimientos del Producto (PRD) - Ayni 📑
 
-This document captures the functional and non-functional requirements to ensure the product solves the right problems for store owners.
+Este documento captura los requerimientos funcionales y no funcionales para asegurar que el producto resuelva los problemas reales de los dueños de tiendas.
 
-## 🎯 Project Goal
-To empower small and large store owners with a mobile-first inventory system that uses camera scanning to simplify operations and billing.
+## 🎯 Objetivo del Proyecto
+Empoderar a dueños de tiendas minoristas y mayoristas con un sistema de inventario móvil que utiliza el escaneo por cámara para simplificar las operaciones y la facturación.
 
-## 📋 Functional Requirements (FR)
+## 📋 Requerimientos Funcionales (RF)
 
-### FR-01: Barcode Scanning
-- The system must capture product barcodes using the mobile camera.
-- Supported formats: EAN-13, UPC-A, QR Code.
+### RF-01: Escaneo de Códigos de Barras
+- El sistema debe capturar códigos de barras de productos usando la cámara móvil.
+- Formatos soportados: EAN-13, UPC-A, QR Code.
 
-### FR-02: Inventory Management
-- Users can create, update, and delete product entries.
-- Each product must have: Name, Category, Price, Stock Quantity, and Barcode.
+### RF-02: Gestión de Inventario
+- Los usuarios pueden crear, actualizar y eliminar entradas de productos.
+- Cada producto debe tener: Nombre, Categoría, Precio, Cantidad en Stock y Código de Barras.
 
-### FR-03: Billing & Sales
-- The user can select items to generate a digital "boleta" (receipt).
-- The system must calculate totals and taxes automatically.
+### RF-03: Facturación y Ventas
+- El usuario puede seleccionar ítems para generar una "boleta" o comprobante de pago simple.
+- El sistema debe calcular totales e impuestos automáticamente.
 
-### FR-04: Multi-User Sync
-- Data must synchronize in real-time across the Android app and the Web dashboard via Supabase.
+### RF-04: Sincronización Multi-Usuario
+- Los datos deben sincronizarse en tiempo real entre la aplicación Android y el dashboard web a través de Supabase.
 
-## ⚙️ Non-Functional Requirements (NFR)
+## ⚙️ Requerimientos No Funcionales (RNF)
 
-### NFR-01: Offline Capability
-- The app must allow product lookup and basic movements without an active internet connection (using local cache).
+### RNF-01: Capacidad Offline
+- La app debe permitir la búsqueda de productos y movimientos básicos sin una conexión activa a internet (usando cache local).
 
-### NFR-02: Performance
-- Camera scanning response time should be under 200ms.
-- Initial data sync should not block the UI.
+### RNF-02: Rendimiento
+- El tiempo de respuesta del escaneo de cámara debe ser inferior a 200ms.
+- La sincronización inicial de datos no debe bloquear la interfaz de usuario.
 
-### NFR-03: Security
-- Store data must be isolated. Owners cannot access data from other stores (Supabase RLS).
+### RNF-03: Seguridad
+- Los datos de la tienda deben estar aislados. Los dueños no pueden acceder a datos de otras tiendas (Supabase RLS).
 
-### NFR-04: Reliability
-- **70% Code Coverage** for business logic to ensure transaction safety.
+### RNF-04: Fiabilidad
+- **70% de Cobertura de Código** para la lógica de negocio para asegurar la seguridad de las transacciones.
 
-## 👥 Stakeholders
-- **Manu**: Product Owner & Mobile Lead.
-- **Jose**: Backend & Integration Lead.
-- **Gri**: Web Dashboard Lead.
+## 👥 Interesados (Stakeholders)
+- **Gri**: Líder de Dashboard Web.
+- **Jose**: Líder de Backend e Integraciones.
+- **Manu**: Product Owner y Líder de Mobile.
 
 ---
-*Standard Practice: Documentation is the blueprint of success.*
+*Práctica Estándar: La documentación es el plano del éxito.*
